@@ -1,0 +1,17 @@
+{
+  "name": "agent-wait-sponsor",
+  "version": "0.1.0",
+  "description": "Opt-in, local-first sponsor cards for Codex wait states.",
+  "author": {
+    "name": "rastagan-git"
+  },
+  "interface": {
+    "displayName": "Agent Wait Sponsor",
+    "shortDescription": "Local sponsor cards while Codex works.",
+    "longDescription": "Shows an opt-in local viewer during Codex turns without sending prompts, code, transcripts, or workspace paths to sponsors.",
+    "developerName": "rastagan-git",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": "Help me configure Agent Wait Sponsor safely."
+  }
+}

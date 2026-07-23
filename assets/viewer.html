@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Agent Wait Sponsor</title>
+    <link rel="stylesheet" href="viewer.css">
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">LOCAL · OPT-IN</p>
+          <h1>Agent Wait Sponsor</h1>
+        </div>
+        <div id="status" class="status" aria-live="polite">Connecting</div>
+      </header>
+
+      <section id="idle" class="idle">
+        <div class="orb" aria-hidden="true"></div>
+        <h2>No active Codex turn</h2>
+        <p>The viewer is ready. Sponsor cards appear only while a local turn is active.</p>
+      </section>
+
+      <article id="card" class="card" hidden>
+        <div class="card-meta">
+          <span>SPONSORED</span>
+          <span id="active-count"></span>
+        </div>
+        <p id="sponsor" class="sponsor"></p>
+        <h2 id="headline"></h2>
+        <p id="body" class="body"></p>
+        <a id="cta" class="cta" target="_blank" rel="noopener noreferrer sponsored" hidden></a>
+      </article>
+
+      <footer>
+        <span>Prompts, code, paths, and model output stay out of sponsor data.</span>
+        <span id="stats"></span>
+      </footer>
+    </main>
+    <script src="viewer.js"></script>
+  </body>
+</html>

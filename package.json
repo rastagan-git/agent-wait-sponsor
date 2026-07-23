@@ -1,0 +1,29 @@
+{
+  "name": "agent-wait-sponsor",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first sponsor cards for Codex wait states",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rastagan-git/agent-wait-sponsor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rastagan-git/agent-wait-sponsor/issues"
+  },
+  "homepage": "https://github.com/rastagan-git/agent-wait-sponsor#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "init": "node scripts/agent-wait-sponsor.mjs init",
+    "enable": "node scripts/agent-wait-sponsor.mjs enable",
+    "disable": "node scripts/agent-wait-sponsor.mjs disable",
+    "status": "node scripts/agent-wait-sponsor.mjs status",
+    "doctor": "node scripts/agent-wait-sponsor.mjs doctor",
+    "shutdown": "node scripts/agent-wait-sponsor.mjs shutdown",
+    "test": "node --test",
+    "check": "node --check scripts/agent-wait-sponsor.mjs && node --check scripts/broker.mjs && node --check assets/viewer.js"
+  },
+  "license": "Apache-2.0"
+}

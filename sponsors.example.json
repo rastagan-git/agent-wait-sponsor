@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "local-demo-one",
+      "sponsor": "Local demo",
+      "headline": "Your sponsor could occupy this wait state",
+      "body": "This fixture stays on your machine. Replace it with a direct sponsor card after agreeing on terms.",
+      "ctaLabel": "",
+      "landingUrl": ""
+    },
+    {
+      "id": "local-demo-two",
+      "sponsor": "Privacy check",
+      "headline": "Prompts are not sponsor inventory",
+      "body": "The hook projects only a keyed turn identifier. Prompt text, code, paths, model output, and transcript locations are discarded.",
+      "ctaLabel": "",
+      "landingUrl": ""
+    }
+  ]
+}

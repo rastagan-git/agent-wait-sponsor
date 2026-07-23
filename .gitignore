@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+coverage/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.env
+.env.*
+dist/
+bin/

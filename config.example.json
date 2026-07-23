@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "enabled": false,
+  "autoOpen": true,
+  "minimumVisibleMs": 2000,
+  "maxTurnAgeMs": 3600000,
+  "reopenCooldownMs": 15000,
+  "sourceFile": "sponsors.json"
+}

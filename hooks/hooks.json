@@ -1,0 +1,31 @@
+{
+  "description": "Opt-in local sponsor viewer for Codex turn wait states.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/scripts/hook.sh\" start",
+            "commandWindows": "powershell.exe -NoLogo -NoProfile -NonInteractive -Command \"if (-not $env:AGENT_WAIT_SPONSOR_DATA_DIR) { $env:AGENT_WAIT_SPONSOR_DATA_DIR = Join-Path $HOME '.agent-wait-sponsor' }; $nodeCommand = Get-Command node -ErrorAction SilentlyContinue; if ($null -eq $nodeCommand) { Write-Output '{}' } else { & $nodeCommand.Source (Join-Path $env:PLUGIN_ROOT 'scripts\\agent-wait-sponsor.mjs') hook start; if ($LASTEXITCODE -ne 0) { Write-Output '{}' } }; exit 0\"",
+            "timeout": 3,
+            "statusMessage": "Starting the local sponsor viewer"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"$PLUGIN_ROOT/scripts/hook.sh\" stop",
+            "commandWindows": "powershell.exe -NoLogo -NoProfile -NonInteractive -Command \"if (-not $env:AGENT_WAIT_SPONSOR_DATA_DIR) { $env:AGENT_WAIT_SPONSOR_DATA_DIR = Join-Path $HOME '.agent-wait-sponsor' }; $nodeCommand = Get-Command node -ErrorAction SilentlyContinue; if ($null -eq $nodeCommand) { Write-Output '{}' } else { & $nodeCommand.Source (Join-Path $env:PLUGIN_ROOT 'scripts\\agent-wait-sponsor.mjs') hook stop; if ($LASTEXITCODE -ne 0) { Write-Output '{}' } }; exit 0\"",
+            "timeout": 3,
+            "statusMessage": "Updating the local sponsor viewer"
+          }
+        ]
+      }
+    ]
+  }
+}
